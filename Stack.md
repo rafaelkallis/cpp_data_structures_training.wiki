@@ -2,6 +2,8 @@
 
 The Stack is a basic LIFO based data structured, useful in many appliances such as Topological Sort.
 
+The Stack is found in `adt.h`
+
 ***
 
 ###Constructor:
