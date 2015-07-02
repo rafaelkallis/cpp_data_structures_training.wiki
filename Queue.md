@@ -1,6 +1,6 @@
 # Data Structures C++ Library Wiki
 
-The Queue is a basic FIFO based data structured, useful in many appliances such as Web Server response management, or a Process Queue for the CPU.
+A Queue is a basic FIFO based data structured, useful in many appliances such as Web Server response management, or a Process Queue for the CPU.
 
 The Queue is found in `adt.h`
 ***
