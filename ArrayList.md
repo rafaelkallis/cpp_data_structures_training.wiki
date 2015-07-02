@@ -3,7 +3,7 @@ The ArrayList is a dynamic memory (de)allocating, useful in many appliances such
 
 The ArrayList is found in `arrays.h`
 
-The Array Expands when it's filled up. It grows by a 1.5 factor, which close to the Golden Ration (φ = 1.61803398.. ) as it's proven to be very efficient and the Java ArrayList also uses the same factor.
+The Array Expands when it's filled up. It grows by a 1.5 factor, which close to the Golden Ration (φ = 1.61803398.. ) as it's proven to be very efficient and the Java API ArrayList also uses the same factor.
 
 The Array Collapses when its used capacity is 45% of the available capacity. I have chosen this factor as after private research I concluded it's efficient (45% of Total Capacity is exactly in the middle of the Previous and Next Expansion Points of the Array, and minimises repeatedly shrinking and growing of array so it keeps the amortised costs as low as possible).
 
