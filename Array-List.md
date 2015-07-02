@@ -1,5 +1,7 @@
 #Data Structures C++ Library Wiki
-The Dynamic Array is a dynamic memory (de)allocating, useful in many appliances such as Heaps and any other Database which needs Constant Insertion and Retrieval Complexity. 
+The ArrayList is a dynamic memory (de)allocating, useful in many appliances such as Heaps and any other Database which needs Constant Insertion and Retrieval Complexity. 
+
+The ArrayList is found in `arrays.h`
 
 The Array Expands when it's filled up. It grows by a 1.5 factor, which close to the Golden Ration (φ = 1.61803398.. ) as it's proven to be very efficient and the Java ArrayList also uses the same factor.
 
