@@ -5,7 +5,7 @@ This Repository consists of Data Structures suitable for any suitable database.
 To learn more about each Structure's functionality, choose the respective Wiki from below.
 
 1. [Stack](https://github.com/rafaelkallis/Data-Structures/wiki/Stack)
-1. Queue
+1. [Queue](https://github.com/rafaelkallis/Data-Structures/wiki/Queue)
 1. Dynamic Array
 1. Heap
 1. Priority Queue
