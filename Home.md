@@ -6,7 +6,7 @@ To learn more about each Structure's functionality, choose the respective Wiki f
 
 1. [Stack](https://github.com/rafaelkallis/Data-Structures/wiki/Stack)
 1. [Queue](https://github.com/rafaelkallis/Data-Structures/wiki/Queue)
-1. Dynamic Array
+1. [Dynamic Array](https://github.com/rafaelkallis/Data-Structures/wiki/Dynamic-Array)
 1. Heap
 1. Priority Queue
 1. Tree
