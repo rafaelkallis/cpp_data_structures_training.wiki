@@ -1,6 +1,6 @@
 # Data Structures C++ Library Wiki
 
-The Stack is a basic LIFO based data structured, useful in many appliances such as Topological Sort.
+A Stack is a basic LIFO based data structured, useful in many appliances such as Topological Sort, Undo/Redo operations, Virtual machines (e.g JVM).
 
 The Stack is found in `adt.h`
 
